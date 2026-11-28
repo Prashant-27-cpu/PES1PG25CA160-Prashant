@@ -1,0 +1,783 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #172033;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+}
+
+.navbar h2 {
+  font-size: 25px;
+  color: #172033;
+}
+
+.navbar h2 span {
+  color: #6366f1;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+}
+
+
+/* ==============================
+   HOMEPAGE HERO SECTION
+============================== */
+
+.hero {
+  min-height: 530px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background: linear-gradient(
+    120deg,
+    #172554,
+    #4338ca,
+    #6366f1
+  );
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tagline {
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 25px;
+  color: #c7d2fe;
+}
+
+.hero h1 {
+  font-size: 55px;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero-content > p:not(.tagline) {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #e0e7ff;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 15px 28px;
+  background: white;
+  color: #4338ca;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+/* ==============================
+   HOMEPAGE FEATURES
+============================== */
+
+.features {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card h3 {
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+
+/* ==============================
+   EVENTS PAGE HEADER
+============================== */
+
+.events-header {
+  padding: 65px 20px;
+  text-align: center;
+  background: #eef2ff;
+}
+
+.events-header h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+  color: #312e81;
+}
+
+
+/* ==============================
+   EVENTS CONTAINER
+============================== */
+
+.events-container {
+  padding: 60px 8%;
+  min-height: 400px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+
+/* ==============================
+   EVENT CARDS
+============================== */
+
+.event-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.event-image {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  background: #e0e7ff;
+  font-size: 55px;
+}
+
+.event-info {
+  padding: 25px;
+}
+
+.event-info h2 {
+  margin-bottom: 15px;
+}
+
+.event-info p {
+  margin-bottom: 12px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.event-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 11px 18px;
+  background: #4f46e5;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+
+/* ==============================
+   EMPTY EVENTS MESSAGE
+============================== */
+
+.empty-events {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.empty-events p {
+  margin-top: 12px;
+  color: #64748b;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+  padding: 35px;
+  background: #172554;
+  color: white;
+  text-align: center;
+  line-height: 2;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 700px) {
+
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .feature-grid,
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .events-header h1 {
+    font-size: 30px;
+  }
+
+  .events-container {
+    padding: 40px 5%;
+  }
+
+}
+/* ==============================
+   AUTHENTICATION PAGES
+   LOGIN & REGISTER
+============================== */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff, #eff6ff);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 45px 40px;
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(40, 50, 100, 0.12);
+  border: 1px solid #e8eaf5;
+}
+
+.auth-brand {
+  display: inline-block;
+  font-size: 25px;
+  font-weight: 800;
+  color: #4f46e5;
+  text-decoration: none;
+  margin-bottom: 35px;
+}
+
+.auth-card h1 {
+  font-size: 32px;
+  color: #172033;
+  margin-bottom: 10px;
+  font-weight: 750;
+}
+
+.auth-subtitle {
+  color: #737b8c;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-card label {
+  font-size: 14px;
+  font-weight: 650;
+  color: #30394d;
+  margin-top: 8px;
+}
+
+.auth-card input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dce1ed;
+  border-radius: 10px;
+  outline: none;
+  background: #fafbff;
+  color: #172033;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.auth-card input:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.auth-card button {
+  width: 100%;
+  height: 50px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.auth-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+.auth-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 28px;
+  color: #737b8c;
+  font-size: 14px;
+}
+
+.auth-footer a {
+  color: #4f46e5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.auth-error {
+  color: #dc2626;
+  background: #fef2f2;
+  padding: 11px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 32px 24px;
+  }
+
+  .auth-card h1 {
+    font-size: 27px;
+  }
+}
+
+/* ADMIN DASHBOARD */
+
+.admin-page {
+  min-height: 100vh;
+  background: #f5f7ff;
+}
+
+.admin-header {
+  padding: 65px 8% 35px;
+}
+
+.admin-header h1 {
+  font-size: 36px;
+  color: #172033;
+  margin-bottom: 10px;
+}
+
+.admin-header p {
+  color: #737b8c;
+}
+
+.admin-stats {
+  padding: 20px 8%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.admin-stat-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.admin-stat-card h3 {
+  color: #737b8c;
+  font-size: 16px;
+}
+
+.admin-stat-card p {
+  font-size: 35px;
+  font-weight: 800;
+  color: #4f46e5;
+  margin-top: 15px;
+}
+
+.admin-actions {
+  padding: 45px 8%;
+}
+
+.admin-actions h2 {
+  margin-bottom: 25px;
+  color: #172033;
+}
+
+.admin-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.admin-action-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #172033;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.admin-action-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.09);
+}
+
+.admin-action-card p {
+  margin-top: 12px;
+  color: #737b8c;
+}
+
+@media (max-width: 700px) {
+  .admin-stats,
+  .admin-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.add-event-card {
+  max-width: 550px;
+}
+
+.add-event-card textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 15px;
+  border: 1px solid #dce1ed;
+  border-radius: 10px;
+  background: #fafbff;
+  color: #172033;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+  outline: none;
+}
+
+.add-event-card textarea:focus {
+  border-color: #6366f1;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.add-event-card textarea::placeholder {
+  color: #9299a8;
+}
+.manage-page {
+  min-height: 100vh;
+  background: #f5f7ff;
+}
+
+.manage-header {
+  padding: 60px 8% 30px;
+}
+
+.manage-header h1 {
+  font-size: 36px;
+  color: #172033;
+}
+
+.manage-header p {
+  color: #737b8c;
+  margin-top: 10px;
+}
+
+.manage-container {
+  padding: 20px 8% 60px;
+}
+
+.manage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.manage-card,
+.edit-form-container {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.manage-card h2,
+.edit-form-container h2 {
+  color: #172033;
+  margin-bottom: 18px;
+}
+
+.manage-card p {
+  color: #737b8c;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.manage-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.manage-buttons button,
+.edit-form-container button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #4f46e5;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.cancel-btn {
+  background: #737b8c;
+  margin-left: 10px;
+}
+
+.edit-form-container {
+  max-width: 600px;
+  margin: 35px auto;
+}
+
+.edit-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-form-container label {
+  font-weight: 600;
+  color: #30394d;
+}
+
+.edit-form-container input,
+.edit-form-container textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce1ed;
+  border-radius: 9px;
+  background: #fafbff;
+  color: #172033;
+  font-size: 15px;
+}
+
+.edit-form-container textarea {
+  min-height: 100px;
+}
+
+.manage-message {
+  padding: 12px;
+  margin-bottom: 20px;
+  background: #e0e7ff;
+  color: #3730a3;
+  border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+  .manage-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* EVENT DETAILS PAGE */
+
+.event-detail-page {
+  min-height: 100vh;
+  background: #f5f7ff;
+}
+
+.event-detail-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.event-detail-card {
+  background: white;
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+}
+
+.event-label {
+  color: #4f46e5;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.event-detail-card h1 {
+  font-size: 36px;
+  color: #172033;
+  margin: 18px 0 30px;
+}
+
+.event-detail-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 25px;
+  background: #f5f7ff;
+  border-radius: 14px;
+}
+
+.event-detail-info strong {
+  color: #4f46e5;
+}
+
+.event-detail-info p {
+  color: #555f73;
+  margin-top: 10px;
+}
+
+.event-description {
+  margin: 35px 0;
+}
+
+.event-description h2 {
+  color: #172033;
+  margin-bottom: 15px;
+}
+
+.event-description p {
+  color: #737b8c;
+  line-height: 1.8;
+}
+
+.register-event-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-event-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.registration-section {
+  margin-top: 25px;
+}
+
+.registration-success {
+  margin-top: 15px;
+  padding: 12px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 8px;
+}
+
+.registration-error {
+  margin-top: 15px;
+  padding: 12px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 8px;
+}
+
+.login-registration-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+.back-events {
+  display: block;
+  margin-top: 25px;
+  text-align: center;
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .event-detail-card {
+    padding: 25px;
+  }
+
+  .event-detail-card h1 {
+    font-size: 28px;
+  }
+
+  .event-detail-info {
+    grid-template-columns: 1fr;
+  }
+}
