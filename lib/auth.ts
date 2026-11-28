@@ -4,6 +4,7 @@ import { createHmac, timingSafeEqual } from "crypto";
 
 const COOKIE_NAME = "event_portal_session";
 
+// GET SECRET
 function getSecret() {
   const secret = process.env.SESSION_SECRET;
 
@@ -16,6 +17,7 @@ function getSecret() {
   return secret;
 }
 
+// SIGN SESSION
 function sign(value: string) {
   return createHmac("sha256", getSecret())
     .update(value)
@@ -50,6 +52,7 @@ export async function createSession(user: {
 
 // GET SESSION
 export async function getSession() {
+  // Prevent prerendering of time-dependent session logic
   await connection();
 
   const cookieStore = await cookies();
@@ -90,7 +93,6 @@ export async function getSession() {
     }
 
     return session;
-
   } catch {
     return null;
   }
@@ -107,7 +109,7 @@ export async function requireAdmin() {
   return session;
 }
 
-// DESTROY SESSION
+// DESTROY SESSION / LOGOUT
 export async function destroySession() {
   const cookieStore = await cookies();
 
