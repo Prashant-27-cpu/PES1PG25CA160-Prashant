@@ -35,9 +35,10 @@ export default async function EventDetailsPage({ params }: Props) {
 
   return (
     <main className="event-detail-page">
-
       <nav className="navbar">
-        <h2>Event<span>Sphere</span></h2>
+        <h2>
+          Event<span>Sphere</span>
+        </h2>
 
         <div className="nav-links">
           <Link href="/">Home</Link>
@@ -47,15 +48,12 @@ export default async function EventDetailsPage({ params }: Props) {
       </nav>
 
       <section className="event-detail-container">
-
         <div className="event-detail-card">
-
           <span className="event-label">EVENT DETAILS</span>
 
           <h1>{event.title}</h1>
 
           <div className="event-detail-info">
-
             <div>
               <strong>📅 Date & Time</strong>
               <p>{event.date.toLocaleString("en-IN")}</p>
@@ -70,7 +68,6 @@ export default async function EventDetailsPage({ params }: Props) {
               <strong>👥 Participants Registered</strong>
               <p>{event._count.registrations}</p>
             </div>
-
           </div>
 
           <div className="event-description">
@@ -83,11 +80,8 @@ export default async function EventDetailsPage({ params }: Props) {
           <Link href="/events" className="back-events">
             ← Back to Events
           </Link>
-
         </div>
-
       </section>
-
     </main>
   );
 }
