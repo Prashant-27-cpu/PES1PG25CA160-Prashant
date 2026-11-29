@@ -32,7 +32,7 @@ export async function createSession(user: {
   const payload = Buffer.from(
     JSON.stringify({
       userId: user.id,
-      role: user.role,
+      role: user.role.trim(),
       expiresAt: Date.now() + 7 * 24 * 60 * 60 * 1000,
     })
   ).toString("base64url");
@@ -92,7 +92,7 @@ export async function getSession() {
       return null;
     }
 
-    return session;
+    return { ...session, role: session.role.trim() };
   } catch {
     return null;
   }

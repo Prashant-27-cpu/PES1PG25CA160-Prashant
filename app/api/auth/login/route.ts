@@ -67,10 +67,12 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const role = user.role.trim();
+
     // CREATE SESSION
     await createSession({
       id: user.id,
-      role: user.role,
+      role,
     });
 
     console.log("LOGIN SUCCESS:", user.email);
@@ -84,7 +86,7 @@ export async function POST(request: NextRequest) {
           id: user.id,
           name: user.name,
           email: user.email,
-          role: user.role,
+          role,
         },
       },
       { status: 200 }
