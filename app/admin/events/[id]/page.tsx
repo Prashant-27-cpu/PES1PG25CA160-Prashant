@@ -2,13 +2,14 @@ import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { connection } from "next/server";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import RegisterButton from "./RegisterButton";
 
 type Props = {
   params: Promise<{ id: string }>;
 };
 
-export default async function EventDetailsPage({ params }: Props) {
+async function EventDetailsContent({ params }: Props) {
   await connection();
 
   const { id } = await params;
@@ -83,5 +84,13 @@ export default async function EventDetailsPage({ params }: Props) {
         </div>
       </section>
     </main>
+  );
+}
+
+export default function EventDetailsPage({ params }: Props) {
+  return (
+    <Suspense fallback={<p>Loading event details...</p>}>
+      <EventDetailsContent params={params} />
+    </Suspense>
   );
 }
